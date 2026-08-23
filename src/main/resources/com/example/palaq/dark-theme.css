@@ -1,0 +1,15 @@
+.root {
+    -fx-background-color: #1E1E1E;
+}
+.label {
+    -fx-text-fill: #EEEEEE;
+}
+
+.warning-text {
+    -fx-text-fill: #8B4513; /* keep it dark brown regardless of theme */
+}
+
+.color-picker .label,
+.choice-box .label {
+    -fx-text-fill: #222222;
+}

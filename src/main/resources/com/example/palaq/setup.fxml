@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.ColorPicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.shape.Circle?>
+<?import javafx.scene.shape.Ellipse?>
+<?import javafx.scene.text.Font?>
+
+
+<BorderPane prefHeight="600" prefWidth="500" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.palaq.SetupController">
+   <top>
+      <HBox prefHeight="79.0" prefWidth="500.0" spacing="10.0" BorderPane.alignment="CENTER">
+         <padding>
+            <Insets bottom="15.0" left="15.0" right="15.0" top="15.0" />
+         </padding>
+         <children>
+            <Label alignment="BOTTOM_LEFT" prefHeight="46.0" prefWidth="170.0" text="Set Up Your Eye" HBox.hgrow="ALWAYS">
+               <font>
+                  <Font size="24.0" />
+               </font>
+               <HBox.margin>
+                  <Insets left="10.0" top="10.0" />
+               </HBox.margin>
+            </Label>
+         </children>
+      </HBox>
+   </top>
+   <center>
+      <VBox alignment="TOP_CENTER" prefHeight="200.0" prefWidth="100.0" spacing="20.0" BorderPane.alignment="CENTER">
+         <padding>
+            <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+         </padding>
+         <children>
+            <Pane fx:id="eyePreviewPane" prefHeight="100.0" prefWidth="150.0">
+               <children>
+                  <Ellipse centerX="75.0" centerY="50.0" fill="WHITE" layoutX="155.0" radiusX="64.0" radiusY="29.0" stroke="BLACK" strokeType="INSIDE" />
+                  <Circle fx:id="previewIris" centerX="75.0" centerY="50.0" fill="RED" layoutX="155.0" radius="24.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
+                  <Circle centerX="75.0" centerY="50.0" layoutX="155.0" radius="11.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
+                  <Circle centerX="68.0" centerY="45.0" fill="WHITE" layoutX="155.0" radius="3.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
+                  <Circle centerX="80.0" centerY="56.0" fill="WHITE" layoutX="155.0" radius="2.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
+               </children>
+            </Pane>
+            <HBox alignment="CENTER" prefHeight="46.0" prefWidth="460.0" spacing="10.0">
+               <padding>
+                  <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+               </padding>
+               <children>
+                  <Label prefHeight="34.0" prefWidth="98.0" text="Iris Color:">
+                     <font>
+                        <Font name="Arial" size="17.0" />
+                     </font>
+                  </Label>
+                  <ColorPicker fx:id="irisColorPicker" onAction="#handleColorChange">
+                     <value>
+                        <Color red="1.0" />
+                     </value>
+                  </ColorPicker>
+               </children>
+            </HBox>
+            <Label fx:id="colorWarningLabel" alignment="CENTER" prefHeight="26.0" prefWidth="215.0" style="-fx-text-fill: red; -fx-font-size: 12;" text="Too dark — reverted to default color" visible="false" wrapText="true" />
+            <HBox alignment="CENTER" prefHeight="32.0" prefWidth="460.0" spacing="10.0">
+               <padding>
+                  <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
+               </padding>
+               <children>
+                  <Label prefHeight="20.0" prefWidth="101.0" text="Position:">
+                     <font>
+                        <Font name="Arial" size="17.0" />
+                     </font>
+                  </Label>
+                  <ChoiceBox fx:id="positionChoiceBox" prefWidth="150.0" />
+               </children>
+            </HBox>
+            <Label alignment="CENTER" prefWidth="400.0" text="Tip: You can also drag the eye anywhere on your screen at any time." wrapText="true">
+               <font>
+                  <Font size="13.0" />
+               </font>
+               <VBox.margin>
+                  <Insets top="10.0" />
+               </VBox.margin>
+            </Label>
+            <HBox alignment="CENTER_RIGHT" prefHeight="54.0" prefWidth="460.0" spacing="10.0">
+               <padding>
+                  <Insets bottom="15.0" left="15.0" right="15.0" top="15.0" />
+               </padding>
+               <children>
+                  <Button fx:id="previousButton" mnemonicParsing="false" onAction="#handlePrevious" text="&lt; Previous" />
+                  <Button fx:id="skipButton" mnemonicParsing="false" onAction="#handleSkip" text="Skip / Use Default" />
+                  <Button fx:id="nextButton" mnemonicParsing="false" onAction="#handleNext" style="-fx-background-color: #4A90D9; -fx-text-fill: white; -fx-font-weight: bold;" text="Next &gt;" />
+               </children>
+               <VBox.margin>
+                  <Insets top="90.0" />
+               </VBox.margin>
+            </HBox>
+         </children>
+      </VBox>
+   </center>
+</BorderPane>
