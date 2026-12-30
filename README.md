@@ -45,6 +45,14 @@ You don't need to install anything special — just open the project in an IDE t
 4. Run the `HelloApplication` class (this is the main entry point of the app)
 
 That's it — the Welcome screen should appear.
+## Screenshots
+
+<img width="1590" height="856" alt="Screenshot 2026-12-30 134525" src="https://github.com/user-attachments/assets/46217224-5a0c-45f3-8f00-f7f6a0387967" />
+
+<img width="1521" height="847" alt="Screenshot 2026-12-30 134950" src="https://github.com/user-attachments/assets/28116187-bba6-4e2b-b3fd-adea43ef399c" />
+
+<img width="1903" height="833" alt="Screenshot 2026-12-30 135207" src="https://github.com/user-attachments/assets/17bcb764-ad1f-4a61-8dd5-b76441cb6dd5" />
+
 
 ## Project Structure
 
